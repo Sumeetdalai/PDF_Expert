@@ -1,4 +1,4 @@
-import fitz
+import pymupdf as fitz
 
 def extract_text(pdf_path):
 
@@ -6,7 +6,6 @@ def extract_text(pdf_path):
 
     document = fitz.open(pdf_path)
     extracted_text = ""
-
 
     for page_number, page in enumerate(document):
 
